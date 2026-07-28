@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=Noto+Serif+Telugu:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&family=Tiro+Telugu:italic&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --wedding-maroon: #58111A;
+  --wedding-maroon-dark: #3B080E;
+  --wedding-gold: #D4AF37;
+  --wedding-cream: #FFFDF5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #3B080E;
+  color: #FFFDF5;
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #3B080E;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F5E296;
+}
+
+/* Custom Typography Utility Classes */
+.font-telugu {
+  font-family: 'Tiro Telugu', 'Noto Serif Telugu', serif;
+}
+
+.font-heading {
+  font-family: 'Cinzel', serif;
+}
