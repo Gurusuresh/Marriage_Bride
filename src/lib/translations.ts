@@ -36,7 +36,7 @@ export const translations = {
       brideBio: "B.Sc (Computer Science).",
       groomRole: "The Groom",
       groomParents: "Son of Sri Jinkala Venkata Rama Subbaiah & Smt. Jinkala Rama Lakshmi",
-      groomBio: "Doctor at Santhiram (D.Pharm).",
+      groomBio: "Doctor at Santhiram (Pharm. D).",
       knotTitle: "Sumangali Knot",
       knotDesc: "Bound together in holy matrimony on an auspicious morning."
     },
@@ -187,8 +187,8 @@ export const translations = {
       brideName: "గురు జ్యోతి",
       brideFull: "గురు జ్యోతి అంబటి (వధువు)",
       weds: "పరిణయం",
-      groomName: "డా. సునీల్ కుమార్",
-      groomFull: "డా. సునీల్ కుమార్ జింకల (వరుడు)",
+      groomName: "డా.. సునీల్ కుమార్",
+      groomFull: "డా.. సునీల్ కుమార్ జింకల (వరుడు)",
       date: "బుధవారం, 26 ఆగస్టు 2026",
       muhurtham: "సుముహూర్తం: ఉదయం 11:23 గంటలకు (శ్రావణ నక్షత్ర యుక్త తులా లగ్నమందు)",
       venueSummary: "ధన లక్ష్మి ఎయిర్ కండిషన్ ఫంక్షన్ హాల్, బనగానపల్లె",
@@ -205,7 +205,7 @@ export const translations = {
       brideBio: "B.Sc (Computer Science).",
       groomRole: "వరుడు (Groom)",
       groomParents: "శ్రీ జింకల వేంకట రామా సుబ్బయ్య & శ్రీమతి జింకల రామా లక్ష్మి గార్ల సుపుత్రుడు",
-      groomBio: "శాంతిరామ్‌ నందు డాక్టర్ (D.Pharm).",
+      groomBio: "శాంతిరామ్‌ నందు డాక్టర్ (Pharm. D).",
       knotTitle: "మాంగళ్య ధారణ",
       knotDesc: "సుముహూర్త లగ్నమందు బంధుమిత్రుల సమక్షంలో శాస్త్రోక్తంగా జరుగు వివాహం."
     },
@@ -243,7 +243,7 @@ export const translations = {
           time: "రాత్రి 08:00 గంటల నుండి",
           venue: "ధన లక్ష్మి ఎయిర్ కండిషన్ ఫంక్షన్ హాల్, బనగానపల్లె",
           mapUrl: "https://maps.google.com/?q=Dhana+Lakshmi+AC+Function+Hall+Banaganapalle",
-          desc: "డిజె సంగీతం, యువత నృత్య సంబరాలు మరియు రుచికరమైన విందు భోజనం.",
+          desc: "డిజె సంగీతం, యువత నృత్య సంబరాలు.",
           icon: "Music"
         },
         {

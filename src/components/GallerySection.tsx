@@ -25,8 +25,8 @@ export default function GallerySection({ lang }: GalleryProps) {
     },
     { 
       src: '/images/groom.png', 
-      caption: lang === 'te' ? 'వరుడు — డా. సునీల్ కుమార్' : 'Groom — Dr. Suneel Kumar',
-      subtitle: lang === 'te' ? 'D. Pharmacy Doctor at Santhiram' : 'D. Pharmacy Doctor at Santhiram',
+      caption: lang === 'te' ? 'వరుడు — డా.. సునీల్ కుమార్' : 'Groom — Dr. Suneel Kumar',
+      subtitle: lang === 'te' ? 'Pharm. D Doctor at Santhiram' : 'Pharm. D Doctor at Santhiram',
       badge: lang === 'te' ? 'వరుడు' : 'Groom',
       fitClass: 'object-cover object-top'
     },
